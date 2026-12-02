@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/60CampusNavigationSystem` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppCampusNavigationSystem`](https://github.com/YuZhangWang/CppCampusNavigationSystem) |
-| 配套博客 | [校园导航系统](https://yuzhang.wang/project-cpp-campus-navigation-system/) |
+| 配套博客 | [校园导航系统](https://yuzhang.wang/182-cpp-campus-navigation-system/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ class Map
 
 ## 相关文章
 
-- 博客文章：[校园导航系统](https://yuzhang.wang/project-cpp-campus-navigation-system/)
+- 博客文章：[校园导航系统](https://yuzhang.wang/182-cpp-campus-navigation-system/)
 - GitHub 仓库：[CppCampusNavigationSystem](https://github.com/YuZhangWang/CppCampusNavigationSystem)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
